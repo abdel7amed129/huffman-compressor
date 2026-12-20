@@ -1,0 +1,151 @@
+======================================================================
+PROJECT 03: HUFFMAN COMPRESSOR — VERIFIED PROGRAM OUTPUTS
+======================================================================
+
+--- 1. MENU RUN: TEST 1, TEST 1 STEPS, TEST 2, TEST 2 STEPS ---
+================ HUFFMAN COMPRESSOR MENU ================
+1. Run Test 1 (letter counts: A 3 B 5 C 6 D 9 E 15)
+2. Run Test 2 (message: ABRACADABRA)
+3. Run with custom letter counts (type 2)
+4. Run with custom message (type 1)
+5. Show steps counted so far
+0. Exit
+=========================================================
+Enter your choice: 1
+
+[Alg 1] Sorted counts: [('A', 3), ('B', 5), ('C', 6), ('D', 9), ('E', 15)]
+
+[Alg 2] Huffman Tree Merges:
+  Merge: A:3 + B:5 = 8
+  Merge: C:6 + (8):8 = 14
+  Merge: D:9 + (14):14 = 23
+  Merge: E:15 + (23):23 = 38
+  Root frequency: 38
+
+letter  count   code          length  bits  
+--------------------------------------------
+A       3       1110          4       12    
+B       5       1111          4       20    
+C       6       110           3       18    
+D       9       10            2       18    
+E       15      0             1       15    
+--------------------------------------------
+total   38                            83    
+
+================ HUFFMAN COMPRESSOR MENU ================
+1. Run Test 1 (letter counts: A 3 B 5 C 6 D 9 E 15)
+2. Run Test 2 (message: ABRACADABRA)
+3. Run with custom letter counts (type 2)
+4. Run with custom message (type 1)
+5. Show steps counted so far
+0. Exit
+=========================================================
+Enter your choice: 5
+
+Steps counted
+----------------------------------------------------------------------
+algorithm     steps     Theta / recurrence
+----------------------------------------------------------------------
+alg1_count    0         Theta(n) (0 when counts given directly)
+alg1_sort     4         Theta(k^2) worst / Theta(k) best
+alg2          9         Theta(k^2) (k - 1 merges + sorted insertion)
+alg3          9         Theta(k + n) (tree walk 2k - 1 + encode n chars)
+alg4          0         Theta(B) (1 tree step per encoded bit B)
+----------------------------------------------------------------------
+
+================ HUFFMAN COMPRESSOR MENU ================
+1. Run Test 1 (letter counts: A 3 B 5 C 6 D 9 E 15)
+2. Run Test 2 (message: ABRACADABRA)
+3. Run with custom letter counts (type 2)
+4. Run with custom message (type 1)
+5. Show steps counted so far
+0. Exit
+=========================================================
+Enter your choice: 2
+
+[Alg 1] Sorted counts: [('C', 1), ('D', 1), ('B', 2), ('R', 2), ('A', 5)]
+
+[Alg 2] Huffman Tree Merges:
+  Merge: C:1 + D:1 = 2
+  Merge: B:2 + R:2 = 4
+  Merge: (2):2 + (4):4 = 6
+  Merge: A:5 + (6):6 = 11
+  Root frequency: 11
+
+letter  count   code          length  bits  
+--------------------------------------------
+C       1       100           3       3     
+D       1       101           3       3     
+B       2       110           3       6     
+R       2       111           3       6     
+A       5       0             1       5     
+--------------------------------------------
+total   11                            23    
+
+Encoded bits: 01101110100010101101110 (23 bits)
+Decoded text: ABRACADABRA
+decode(encode(text)) == text -> True
+
+================ HUFFMAN COMPRESSOR MENU ================
+1. Run Test 1 (letter counts: A 3 B 5 C 6 D 9 E 15)
+2. Run Test 2 (message: ABRACADABRA)
+3. Run with custom letter counts (type 2)
+4. Run with custom message (type 1)
+5. Show steps counted so far
+0. Exit
+=========================================================
+Enter your choice: 5
+
+Steps counted
+----------------------------------------------------------------------
+algorithm     steps     Theta / recurrence
+----------------------------------------------------------------------
+alg1_count    11        Theta(n) (0 when counts given directly)
+alg1_sort     8         Theta(k^2) worst / Theta(k) best
+alg2          10        Theta(k^2) (k - 1 merges + sorted insertion)
+alg3          20        Theta(k + n) (tree walk 2k - 1 + encode n chars)
+alg4          23        Theta(B) (1 tree step per encoded bit B)
+----------------------------------------------------------------------
+
+================ HUFFMAN COMPRESSOR MENU ================
+1. Run Test 1 (letter counts: A 3 B 5 C 6 D 9 E 15)
+2. Run Test 2 (message: ABRACADABRA)
+3. Run with custom letter counts (type 2)
+4. Run with custom message (type 1)
+5. Show steps counted so far
+0. Exit
+=========================================================
+Enter your choice: 0
+Exiting Huffman Compressor.
+
+--- 2. ALGORITHM 04 CHECK: 3 DIFFERENT TEXTS ---
+[Alg 2] Huffman Tree Merges:
+  Merge: C:1 + D:1 = 2
+  Merge: B:2 + R:2 = 4
+  Merge: (2):2 + (4):4 = 6
+  Merge: A:5 + (6):6 = 11
+  Root frequency: 11
+Text 1: 'ABRACADABRA' -> 23 bits -> decoded='ABRACADABRA' | match=True | alg4 steps=23
+
+[Alg 2] Huffman Tree Merges:
+  Merge: A:1 + C:1 = 2
+  Merge: D:1 + G:1 = 2
+  Merge: H:1 + I:1 = 2
+  Merge: K:1 + M:1 = 2
+  Merge: R:1 + S:1 = 2
+  Merge: U:1 + W:1 = 2
+  Merge:  :2 + F:2 = 4
+  Merge: N:2 + O:2 = 4
+  Merge: (2):2 + (2):2 = 4
+  Merge: (2):2 + (2):2 = 4
+  Merge: (2):2 + (2):2 = 4
+  Merge: (4):4 + (4):4 = 8
+  Merge: (4):4 + (4):4 = 8
+  Merge: (4):4 + (8):8 = 12
+  Merge: (8):8 + (12):12 = 20
+  Root frequency: 20
+Text 2: 'HUFFMAN CODING WORKS' -> 80 bits -> decoded='HUFFMAN CODING WORKS' | match=True | alg4 steps=80
+
+[Alg 2] Huffman Tree Merges:
+  Root frequency: 4
+Text 3: 'AAAA' -> 4 bits -> decoded='AAAA' | match=True | alg4 steps=4

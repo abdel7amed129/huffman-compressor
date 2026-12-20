@@ -1,0 +1,231 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [ 5 0 R 7 0 R 9 0 R ] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 2983 >>
+stream
+BT
+/F2 10 Tf
+42 805 Td
+(Project 03: Huffman Compressor - Program Output on Test Input \(Page 1/3\)) Tj
+/F1 9 Tf
+0 -22 Td
+12 TL
+(======================================================================) Tj T*
+(PROJECT 03: HUFFMAN COMPRESSOR ? VERIFIED PROGRAM OUTPUTS) Tj T*
+(======================================================================) Tj T*
+() Tj T*
+(--- 1. MENU RUN: TEST 1, TEST 1 STEPS, TEST 2, TEST 2 STEPS ---) Tj T*
+(================ HUFFMAN COMPRESSOR MENU ================) Tj T*
+(1. Run Test 1 \(letter counts: A 3 B 5 C 6 D 9 E 15\)) Tj T*
+(2. Run Test 2 \(message: ABRACADABRA\)) Tj T*
+(3. Run with custom letter counts \(type 2\)) Tj T*
+(4. Run with custom message \(type 1\)) Tj T*
+(5. Show steps counted so far) Tj T*
+(0. Exit) Tj T*
+(=========================================================) Tj T*
+(Enter your choice: 1) Tj T*
+() Tj T*
+([Alg 1] Sorted counts: [\('A', 3\), \('B', 5\), \('C', 6\), \('D', 9\), \('E', 15\)]) Tj T*
+() Tj T*
+([Alg 2] Huffman Tree Merges:) Tj T*
+(  Merge: A:3 + B:5 = 8) Tj T*
+(  Merge: C:6 + \(8\):8 = 14) Tj T*
+(  Merge: D:9 + \(14\):14 = 23) Tj T*
+(  Merge: E:15 + \(23\):23 = 38) Tj T*
+(  Root frequency: 38) Tj T*
+() Tj T*
+(letter  count   code          length  bits  ) Tj T*
+(--------------------------------------------) Tj T*
+(A       3       1110          4       12    ) Tj T*
+(B       5       1111          4       20    ) Tj T*
+(C       6       110           3       18    ) Tj T*
+(D       9       10            2       18    ) Tj T*
+(E       15      0             1       15    ) Tj T*
+(--------------------------------------------) Tj T*
+(total   38                            83    ) Tj T*
+() Tj T*
+(================ HUFFMAN COMPRESSOR MENU ================) Tj T*
+(1. Run Test 1 \(letter counts: A 3 B 5 C 6 D 9 E 15\)) Tj T*
+(2. Run Test 2 \(message: ABRACADABRA\)) Tj T*
+(3. Run with custom letter counts \(type 2\)) Tj T*
+(4. Run with custom message \(type 1\)) Tj T*
+(5. Show steps counted so far) Tj T*
+(0. Exit) Tj T*
+(=========================================================) Tj T*
+(Enter your choice: 5) Tj T*
+() Tj T*
+(Steps counted) Tj T*
+(----------------------------------------------------------------------) Tj T*
+(algorithm     steps     Theta / recurrence) Tj T*
+(----------------------------------------------------------------------) Tj T*
+(alg1_count    0         Theta\(n\) \(0 when counts given directly\)) Tj T*
+(alg1_sort     4         Theta\(k^2\) worst / Theta\(k\) best) Tj T*
+(alg2          9         Theta\(k^2\) \(k - 1 merges + sorted insertion\)) Tj T*
+(alg3          9         Theta\(k + n\) \(tree walk 2k - 1 + encode n chars\)) Tj T*
+(alg4          0         Theta\(B\) \(1 tree step per encoded bit B\)) Tj T*
+(----------------------------------------------------------------------) Tj T*
+() Tj T*
+(================ HUFFMAN COMPRESSOR MENU ================) Tj T*
+(1. Run Test 1 \(letter counts: A 3 B 5 C 6 D 9 E 15\)) Tj T*
+(2. Run Test 2 \(message: ABRACADABRA\)) Tj T*
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 2796 >>
+stream
+BT
+/F2 10 Tf
+42 805 Td
+(Project 03: Huffman Compressor - Program Output on Test Input \(Page 2/3\)) Tj
+/F1 9 Tf
+0 -22 Td
+12 TL
+(3. Run with custom letter counts \(type 2\)) Tj T*
+(4. Run with custom message \(type 1\)) Tj T*
+(5. Show steps counted so far) Tj T*
+(0. Exit) Tj T*
+(=========================================================) Tj T*
+(Enter your choice: 2) Tj T*
+() Tj T*
+([Alg 1] Sorted counts: [\('C', 1\), \('D', 1\), \('B', 2\), \('R', 2\), \('A', 5\)]) Tj T*
+() Tj T*
+([Alg 2] Huffman Tree Merges:) Tj T*
+(  Merge: C:1 + D:1 = 2) Tj T*
+(  Merge: B:2 + R:2 = 4) Tj T*
+(  Merge: \(2\):2 + \(4\):4 = 6) Tj T*
+(  Merge: A:5 + \(6\):6 = 11) Tj T*
+(  Root frequency: 11) Tj T*
+() Tj T*
+(letter  count   code          length  bits  ) Tj T*
+(--------------------------------------------) Tj T*
+(C       1       100           3       3     ) Tj T*
+(D       1       101           3       3     ) Tj T*
+(B       2       110           3       6     ) Tj T*
+(R       2       111           3       6     ) Tj T*
+(A       5       0             1       5     ) Tj T*
+(--------------------------------------------) Tj T*
+(total   11                            23    ) Tj T*
+() Tj T*
+(Encoded bits: 01101110100010101101110 \(23 bits\)) Tj T*
+(Decoded text: ABRACADABRA) Tj T*
+(decode\(encode\(text\)\) == text -> True) Tj T*
+() Tj T*
+(================ HUFFMAN COMPRESSOR MENU ================) Tj T*
+(1. Run Test 1 \(letter counts: A 3 B 5 C 6 D 9 E 15\)) Tj T*
+(2. Run Test 2 \(message: ABRACADABRA\)) Tj T*
+(3. Run with custom letter counts \(type 2\)) Tj T*
+(4. Run with custom message \(type 1\)) Tj T*
+(5. Show steps counted so far) Tj T*
+(0. Exit) Tj T*
+(=========================================================) Tj T*
+(Enter your choice: 5) Tj T*
+() Tj T*
+(Steps counted) Tj T*
+(----------------------------------------------------------------------) Tj T*
+(algorithm     steps     Theta / recurrence) Tj T*
+(----------------------------------------------------------------------) Tj T*
+(alg1_count    11        Theta\(n\) \(0 when counts given directly\)) Tj T*
+(alg1_sort     8         Theta\(k^2\) worst / Theta\(k\) best) Tj T*
+(alg2          10        Theta\(k^2\) \(k - 1 merges + sorted insertion\)) Tj T*
+(alg3          20        Theta\(k + n\) \(tree walk 2k - 1 + encode n chars\)) Tj T*
+(alg4          23        Theta\(B\) \(1 tree step per encoded bit B\)) Tj T*
+(----------------------------------------------------------------------) Tj T*
+() Tj T*
+(================ HUFFMAN COMPRESSOR MENU ================) Tj T*
+(1. Run Test 1 \(letter counts: A 3 B 5 C 6 D 9 E 15\)) Tj T*
+(2. Run Test 2 \(message: ABRACADABRA\)) Tj T*
+(3. Run with custom letter counts \(type 2\)) Tj T*
+(4. Run with custom message \(type 1\)) Tj T*
+(5. Show steps counted so far) Tj T*
+(0. Exit) Tj T*
+ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 1498 >>
+stream
+BT
+/F2 10 Tf
+42 805 Td
+(Project 03: Huffman Compressor - Program Output on Test Input \(Page 3/3\)) Tj
+/F1 9 Tf
+0 -22 Td
+12 TL
+(=========================================================) Tj T*
+(Enter your choice: 0) Tj T*
+(Exiting Huffman Compressor.) Tj T*
+() Tj T*
+(--- 2. ALGORITHM 04 CHECK: 3 DIFFERENT TEXTS ---) Tj T*
+([Alg 2] Huffman Tree Merges:) Tj T*
+(  Merge: C:1 + D:1 = 2) Tj T*
+(  Merge: B:2 + R:2 = 4) Tj T*
+(  Merge: \(2\):2 + \(4\):4 = 6) Tj T*
+(  Merge: A:5 + \(6\):6 = 11) Tj T*
+(  Root frequency: 11) Tj T*
+(Text 1: 'ABRACADABRA' -> 23 bits -> decoded='ABRACADABRA' | match=True | alg4 steps=23) Tj T*
+() Tj T*
+([Alg 2] Huffman Tree Merges:) Tj T*
+(  Merge: A:1 + C:1 = 2) Tj T*
+(  Merge: D:1 + G:1 = 2) Tj T*
+(  Merge: H:1 + I:1 = 2) Tj T*
+(  Merge: K:1 + M:1 = 2) Tj T*
+(  Merge: R:1 + S:1 = 2) Tj T*
+(  Merge: U:1 + W:1 = 2) Tj T*
+(  Merge:  :2 + F:2 = 4) Tj T*
+(  Merge: N:2 + O:2 = 4) Tj T*
+(  Merge: \(2\):2 + \(2\):2 = 4) Tj T*
+(  Merge: \(2\):2 + \(2\):2 = 4) Tj T*
+(  Merge: \(2\):2 + \(2\):2 = 4) Tj T*
+(  Merge: \(4\):4 + \(4\):4 = 8) Tj T*
+(  Merge: \(4\):4 + \(4\):4 = 8) Tj T*
+(  Merge: \(4\):4 + \(8\):8 = 12) Tj T*
+(  Merge: \(8\):8 + \(12\):12 = 20) Tj T*
+(  Root frequency: 20) Tj T*
+(Text 2: 'HUFFMAN CODING WORKS' -> 80 bits -> decoded='HUFFMAN CODING WORKS' | match=True |) Tj T*
+(alg4 steps=80) Tj T*
+() Tj T*
+([Alg 2] Huffman Tree Merges:) Tj T*
+(  Root frequency: 4) Tj T*
+(Text 3: 'AAAA' -> 4 bits -> decoded='AAAA' | match=True | alg4 steps=4) Tj T*
+ET
+endstream
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000129 00000 n 
+0000000197 00000 n 
+0000000270 00000 n 
+0000000406 00000 n 
+0000003441 00000 n 
+0000003577 00000 n 
+0000006425 00000 n 
+0000006562 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R >>
+startxref
+8113
+%%EOF
